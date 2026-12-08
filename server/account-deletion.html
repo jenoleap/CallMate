@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delete your Call Mate account</title>
+<style>body{font:1rem/1.55 system-ui;background:#f5f8f7;color:#193634;margin:0}main{max-width:34rem;margin:8vh auto;padding:1.5rem}label,input,button{display:block}input,button{font:inherit;padding:.7rem;border:1px solid #647c79;border-radius:.5rem;margin:.5rem 0 1rem}button{background:#12685e;color:white;cursor:pointer}button:disabled{opacity:.6}input{max-width:90%;width:22rem}</style>
+<main><p>Call Mate</p><h1>Delete your account</h1>
+<p>Verify your email to delete your account and sign out on every device. Your dedicated assistant will be removed from your account. Its call history, recordings and voice profile will be queued for removal by the service operator.</p>
+<form id="form"><label for="email">Account email</label><input type="email" id="email" required autocomplete="email">
+<div id="verify" hidden><label for="code">Eight-digit email code</label><input id="code" inputmode="numeric" pattern="[0-9]{8}" autocomplete="one-time-code"></div>
+<button id="submit">Send verification code</button></form><p role="status" id="status"></p></main>
+<script src="account-deletion.js"></script>
+</html>
